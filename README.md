@@ -16,7 +16,7 @@ Use your iPhone as a trackpad, keyboard and shortcut pad for your Mac. When your
 2. Open Vibe Keys. Allow it in System Settings → Privacy & Security → Accessibility so your phone can move the pointer and type.
 3. Connect both devices to the same local network. In the iPhone app, scan the **pairing code displayed by the Mac app**.
 
-[![Vibe Keys on iPhone](https://vibekeys.work/assets/hero-two-hand.jpg)](https://vibekeys.work/)
+[![Vibe Keys · The best gear for vibe coding? Your phone. Classic Silver with the input field, trackpad, Touch Bar and mic key labeled.](./vibe-keys.svg)](https://vibekeys.work/)
 
 ## Try it from the couch
 
