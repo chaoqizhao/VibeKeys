@@ -32,11 +32,14 @@ The paid iPhone app requires iOS 17 or later. The free Mac companion runs on App
 
 On supported versions, turn on **Allow Bluetooth** below the QR code on your Mac. Keep the devices close and grant Bluetooth access on both. Scan the same QR code, or tap your Mac under **Settings → Devices** on your iPhone if you’ve already paired it. Your phone tries the local network first, falls back to Bluetooth if needed, and switches back when it can reach your Mac and you’ve finished the current action. [Connection help](https://vibekeys.work/support#bluetooth-en)
 
-## Try it from the couch
+## What you can do from your iPhone
 
-- **Trackpad** · Slide one finger to move the pointer, tap to click and use two fingers to scroll.
-- **Shortcuts** · Set four keys for the active Mac app. Switch from a browser to Terminal using the Touch Bar.
-- **Voice input** · Click a text field on your Mac, then hold the mic key on iPhone. Release to send the text. In-app dictation requires iOS 26 and a supported device and language. On earlier versions, use keyboard dictation.
+- **[Dictate a coding prompt on your Mac](https://vibekeys.work/guides/voice-coding-on-mac)**. Click the chat box, hold the mic key and say “Move the sign-in button to the right.” Let go to review the text before you send it.
+- **[Set up shortcuts for each Mac app](https://vibekeys.work/guides/iphone-shortcut-keypad)**. You get four keys per app. Set the second key to open a new tab in Safari. Switch to Music and the same key can pause the song.
+- **[Use your iPhone as a Mac trackpad](https://vibekeys.work/guides/iphone-as-mac-trackpad)**. Tap with two fingers to right-click. If you run out of room while dragging a window, turn on drag lock so you can lift your finger and keep going.
+- **[Control a Mac mini connected to your TV](https://vibekeys.work/guides/control-mac-mini-from-iphone)**. Open Safari from the Touch Bar on your phone, dictate a movie title and scroll through the results from the couch.
+
+The mic key requires iOS 26 and a supported device and language. On earlier versions, use the microphone on the iPhone keyboard.
 
 ## 用 iPhone 遥控 Mac
 
@@ -53,6 +56,13 @@ Mac mini 接上电视后，坐在沙发上也能用 iPhone 移动光标、双指
 **没有共用 Wi-Fi？** 蓝牙直连需要 iPhone 版 0.2.1 和 Mac 版 0.9.0 或更新版本。旧版需要两台设备接入同一局域网。
 
 在支持蓝牙的 Mac 端，打开二维码下方的「允许蓝牙直连」。两台设备靠近，按提示允许蓝牙访问。首次配对扫同一个二维码，已配对过就在 iPhone 端「设置 → 设备」里点这台 Mac。手机优先走局域网，连不上时自动尝试蓝牙。局域网恢复后，手机会在操作间隙切回。[连接与排错](https://vibekeys.work/support#bluetooth-zh)
+
+### 用 iPhone 操作 Mac
+
+- **[用语音给编程助手下指令](https://vibekeys.work/guides/zh/voice-coding-on-mac)**。点一下对话框，按住语音键说“把登录按钮移到右边”。松手后文字会出现在输入框里，检查完再发送。
+- **[给每个应用设四个快捷键](https://vibekeys.work/guides/zh/iphone-shortcut-keypad)**。把 Safari 的第二个键设成「新标签」。切到「音乐」，同一个位置就能暂停播放。
+- **[把 iPhone 当作 Mac 触控板](https://vibekeys.work/guides/zh/iphone-as-mac-trackpad)**。双指轻点就是右键。拖窗口时手指滑到了边缘？开启拖移锁定，抬手换个位置就能接着拖。
+- **[坐在沙发上遥控接电视的 Mac mini](https://vibekeys.work/guides/zh/control-mac-mini-from-iphone)**。从手机的 Touch Bar 打开 Safari，按住语音键说出片名，再用双指滚动挑选影片。
 
 应用内语音输入需要 iOS 26 和受支持的设备及语言。较早的 iOS 版本可以用系统键盘听写。
 
